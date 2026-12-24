@@ -773,3 +773,88 @@ body {
         transition-duration: 0.01ms !important;
     }
 }
+/* =========================================
+   FINAL FIX — REMOVE OLD BACKGROUND CONFLICTS
+========================================= */
+
+/* Force dark page background */
+html,
+body {
+    background-color: #080b18 !important;
+    color: #ffffff !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* Remove old video background and overlays */
+#background-video,
+.video-overlay,
+#tech-background,
+.background-controls {
+    display: none !important;
+}
+
+/* AI Network stays behind website */
+#ai-network {
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 0 !important;
+    pointer-events: none !important;
+}
+
+/* Keep website content above animation */
+.container {
+    position: relative !important;
+    z-index: 2 !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* Force dark hero */
+.hero {
+    background: rgba(12, 17, 35, 0.96) !important;
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+/* Force dark sections and cards */
+.section,
+.card,
+.skill-box,
+.language-box,
+.expertise-list li {
+    opacity: 1 !important;
+    filter: none !important;
+}
+
+.section {
+    background: rgba(17, 24, 45, 0.96) !important;
+}
+
+.card,
+.skill-box,
+.language-box,
+.expertise-list li {
+    background: rgba(25, 32, 55, 0.97) !important;
+}
+
+/* Keep text readable */
+.hero .name {
+    color: #ffffff !important;
+}
+
+.hero .role,
+.section p,
+.card p {
+    color: #e2e8f0 !important;
+}
+
+/* Prevent horizontal overflow */
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
